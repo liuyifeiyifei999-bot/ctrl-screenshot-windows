@@ -115,9 +115,7 @@ The Free edition launches a hidden PowerShell listener through VBScript. It coun
 
 ## 联系 / Contact
 
-- GitHub: [liuyifeiyifei999-bot](https://github.com/liuyifeiyifei999-bot)
-- Email: [liuyifeiyifei999@gmail.com](mailto:liuyifeiyifei999@gmail.com)
-- WeChat: `ZZSygwh2025`
+公开历史仓不在 README 中保留个人邮箱或即时通讯账号；如需反馈，请使用 GitHub 仓库的公开 Issue。
 
 ## License
 
